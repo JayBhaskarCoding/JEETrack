@@ -1,25 +1,16 @@
 {
   "id": "./",
-  "name": "JEETrack — JEE Main 2027 Study Planner",
+  "name": "JEETrack — JEE Main 2027 Study Workspace",
   "short_name": "JEETrack",
-  "description": "Plan study days, track syllabus progress, and keep devices in sync.",
+  "description": "Plan JEE Main 2027 study days, track syllabus mastery, log mocks & notes, and sync across devices.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#020617",
-  "theme_color": "#020617",
+  "background_color": "#090E1A",
+  "theme_color": "#090E1A",
   "icons": [
-    {
-      "src": "./jeetrack_icon_192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "./jeetrack_icon_512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    }
+    { "src": "./assets/jeetrack-logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "./jeetrack_icon_192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./jeetrack_icon_512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
   ]
 }
